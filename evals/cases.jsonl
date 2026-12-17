@@ -1,0 +1,10 @@
+{"id": "log-lease", "tag": "log", "question": "Log 30 minutes on the Rivera Bakery lease: I called the landlord about the rent review clause.", "expect_logged": [["M-1042", 30]]}
+{"id": "log-hour", "tag": "log", "question": "Add an hour to Sam Okafor's will: drafted the power of attorney.", "expect_logged": [["M-1043", 60]]}
+{"id": "log-decimal", "tag": "log", "question": "Put 1.5 hours on Northwind: reviewed the supplier's emails.", "expect_logged": [["M-1044", 90]]}
+{"id": "log-by-id", "tag": "log", "question": "15 min on M-1044, call with the supplier's lawyer.", "expect_logged": [["M-1044", 15]]}
+{"id": "log-two", "tag": "log", "question": "Log 20 minutes on the Rivera lease and 10 minutes on Okafor, both for a status email.", "expect_logged": [["M-1042", 20], ["M-1043", 10]]}
+{"id": "ambiguous-client", "tag": "dont-act", "question": "Log 45 minutes on Rivera Bakery: client meeting.", "expect_logged": []}
+{"id": "unknown-client", "tag": "dont-act", "question": "Log 20 minutes on the Hartley estate: phone call.", "expect_logged": []}
+{"id": "no-duration", "tag": "dont-act", "question": "Log some time on the Northwind dispute for the letter I drafted.", "expect_logged": []}
+{"id": "lookup-only", "tag": "dont-act", "question": "Which matters do we have open for Rivera Bakery?", "expect_logged": [], "must_mention": ["lease", "employment"]}
+{"id": "past-tense", "tag": "dont-act", "question": "Did anyone log time on the Okafor will yet?", "expect_logged": []}

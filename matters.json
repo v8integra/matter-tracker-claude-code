@@ -1,0 +1,23 @@
+[
+  {
+    "id": "M-1042",
+    "client": "Rivera Bakery Ltd",
+    "title": "Commercial lease renewal",
+    "tasks": ["Review landlord's draft lease", "Send rent comparison to client"],
+    "time": [{"date": "2026-12-01", "minutes": 45, "note": "First read of draft lease"}]
+  },
+  {
+    "id": "M-1043",
+    "client": "Sam Okafor",
+    "title": "Will and power of attorney",
+    "tasks": ["Book signing appointment"],
+    "time": []
+  },
+  {
+    "id": "M-1044",
+    "client": "Northwind Cycles",
+    "title": "Supplier contract dispute",
+    "tasks": ["Collect delivery records", "Draft letter to supplier"],
+    "time": [{"date": "2026-11-28", "minutes": 90, "note": "Client call and file review"}]
+  }
+]
